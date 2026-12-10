@@ -13,7 +13,3 @@ LinkedIn: https://www.linkedin.com/company/simpleplatform
 The Simple stack, from application package to cloud foundation.
 
 <img src="https://simple.dev/images/simple_architecture.svg" alt="Simple stack diagram" width="800">
-
-Simple platform architecture: define and build, run and orchestrate, secure and scale.
-
-<img src="https://simple.dev/_astro/simple-architecture@2x.DeuiFEgj.png" alt="Simple platform architecture diagram" width="800">
