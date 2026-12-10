@@ -1,6 +1,6 @@
-# Simple Platform
+<a href="https://simple.dev"><img src="https://simple.dev/images/simple-black-full.svg" alt="Simple" width="240"></a>
 
-[![Simple](https://simple.dev/images/logo.svg)](https://simple.dev)
+# Simple Platform
 
 Simple (simple.dev) is an AI, data, and workflow platform that lets operations teams build and run AI-powered workflow applications without a large engineering team. AI agents do the routine work under human supervision, on top of the systems a company already has.
 
