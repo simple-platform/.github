@@ -9,5 +9,4 @@ Blog: https://simple.dev/blog
 Documentation: https://simple.dev/docs  
 Changelog: https://simple.dev/changelog
 
-X: https://x.com/munjalapatel  
 LinkedIn: https://www.linkedin.com/company/simpleplatform
