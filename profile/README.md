@@ -7,6 +7,7 @@ We automate your first workflow in 10 business days from kickoff. Your first wor
 Website: https://simple.dev  
 Blog: https://simple.dev/blog  
 Documentation: https://simple.dev/docs  
+Changelog: https://simple.dev/changelog
+
 X: https://x.com/munjalapatel  
-Changelog: https://simple.dev/changelog  
 LinkedIn: https://www.linkedin.com/company/simpleplatform
